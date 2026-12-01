@@ -1,0 +1,12 @@
+
+server_id,environment,instance_type,region,monthly_cost_usd,criticality,owner
+SRV001,Production,Large,eu-west-1,320,High,Finance
+SRV002,Development,Medium,eu-west-1,180,Low,Development
+SRV003,Testing,Small,eu-west-1,75,Low,QA
+SRV004,Production,Medium,eu-west-1,180,High,Operations
+SRV005,Development,Large,eu-west-1,320,Low,Development
+SRV006,Testing,Medium,eu-west-1,180,Low,QA
+SRV007,Production,Large,eu-west-1,320,High,Analytics
+SRV008,Staging,Small,eu-west-1,75,Low,IT
+SRV009,Development,Small,eu-west-1,75,Low,Development
+SRV010,Production,Medium,eu-west-1,180,Medium,Operations
